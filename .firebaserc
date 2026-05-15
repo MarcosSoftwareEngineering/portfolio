@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "portfolio-marcos-6c5ef"
+  },
+  "targets": {
+    "portfolio-marcos-6c5ef": {
+      "hosting": {
+        "portfolio-marcos": [
+          "portfolio-marcos-mse"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
